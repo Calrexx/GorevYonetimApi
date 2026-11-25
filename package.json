@@ -1,0 +1,14 @@
+{
+  "name": "backendproje",
+  "version": "1.0.0",
+  "description": "JSON dosyası kullanan çalışan ve görev yönetim REST API'si",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
